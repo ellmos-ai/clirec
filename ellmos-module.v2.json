@@ -2,6 +2,8 @@
   "schema": "ellmos.module.v2",
   "id": "clirec",
   "display_name": "clirec",
+  "description": "Records GUI demonstrations for CLI and AI-agent workflows so that people and agents can replay them later. Typed text is stored as placeholders by default.",
+  "description_i18n": {"de": "Zeichnet Bedienabläufe auf dem Bildschirm (GUI) für Kommandozeilen- und KI-Agenten-Arbeit auf, damit Menschen und Agenten sie später nachvollziehen oder abspielen können. Getippter Text wird standardmäßig als Platzhalter gespeichert.", "en": "Records GUI demonstrations for CLI and AI-agent workflows so that people and agents can replay them later. Typed text is stored as placeholders by default."},
   "category": "tools",
   "kind": "tool",
   "status": "development",
