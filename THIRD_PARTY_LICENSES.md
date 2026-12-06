@@ -1,6 +1,6 @@
 # Third-Party License Information
 
-> Project: ellmos-ai/clirec (source version 0.3.0)
+> Project: open201miles/clirec (source version 0.3.0)
 > Project license: MIT License (see LICENSE)
 > Attribution: NOTICE
 > Audit Date: 2026-11-01 (Pfad B Re-Audit; previous audits 2026-10-30, 2026-10-09, 2026-10-03, 2026-09-29, 2026-09-26, 2026-09-23, 2026-09-16)

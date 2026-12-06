@@ -1,6 +1,6 @@
 # Contributing to clirec
 
-Thank you for your interest in contributing to clirec (ellmos-ai/clirec), a
+Thank you for your interest in contributing to clirec (open201miles/clirec), a
 Python CLI and library for human-readable GUI demonstrations.
 
 [English](#implementation-notes) | [Deutsch](#hinweise-zur-implementierung-deutsch)
@@ -39,7 +39,7 @@ In accordance with Plan D development standards, development takes place in the
 canonical local repository (`C:\_Local_DEV\repos\clirec`):
 
 ```bash
-git clone https://github.com/ellmos-ai/clirec.git
+git clone https://github.com/open201miles/clirec.git
 cd clirec
 python -m venv .venv
 source .venv/bin/activate  # On PowerShell: .venv\Scripts\Activate.ps1
@@ -89,7 +89,7 @@ Die Quelltextversion bleibt während dieses Wartungszyklus auf 0.3.0 eingefroren
 Die Entwicklung erfolgt im kanonischen lokalen Repository (`C:\_Local_DEV\repos\clirec`):
 
 ```powershell
-git clone https://github.com/ellmos-ai/clirec.git
+git clone https://github.com/open201miles/clirec.git
 cd clirec
 python -m venv .venv
 .venv\Scripts\Activate.ps1

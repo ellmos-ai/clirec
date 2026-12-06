@@ -5,10 +5,10 @@
 
 [English](README.md) | [Deutsch](README_de.md)
 
-[![clirec tests](https://github.com/ellmos-ai/clirec/actions/workflows/tests.yml/badge.svg)](https://github.com/ellmos-ai/clirec/actions/workflows/tests.yml)
-[![CodeQL](https://github.com/ellmos-ai/clirec/actions/workflows/codeql.yml/badge.svg)](https://github.com/ellmos-ai/clirec/actions/workflows/codeql.yml)
+[![clirec tests](https://github.com/open201miles/clirec/actions/workflows/tests.yml/badge.svg)](https://github.com/open201miles/clirec/actions/workflows/tests.yml)
+[![CodeQL](https://github.com/open201miles/clirec/actions/workflows/codeql.yml/badge.svg)](https://github.com/open201miles/clirec/actions/workflows/codeql.yml)
 [![Tests: 146 passed](https://img.shields.io/badge/tests-146%20passed%20%7C%20100%25%20green-success)](tests/)
-[![Python Version](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg)](https://github.com/ellmos-ai/clirec)
+[![Python Version](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg)](https://github.com/open201miles/clirec)
 [![Verified: 2026-11-01](https://img.shields.io/badge/verified-2026--11--01-blue.svg)](tests/test_metadata.py)
 [![Level 1 SBOM: Text](https://img.shields.io/badge/Level%201%20SBOM-Text%20Companion-blue)](THIRD_PARTY_LICENSES.txt)
 [![Contributing Guidelines](https://img.shields.io/badge/Contributing-Guidelines-blue)](CONTRIBUTING.md)
@@ -368,13 +368,13 @@ Install directly from the Git repository:
 
 ```bash
 # Core package (pure Python stdlib + ctypes, zero dependencies)
-pip install git+https://github.com/ellmos-ai/clirec.git
+pip install git+https://github.com/open201miles/clirec.git
 
 # Optional extras
-pip install "clirec[record] @ git+https://github.com/ellmos-ai/clirec.git"  # pynput cross-platform backend
-pip install "clirec[uia] @ git+https://github.com/ellmos-ai/clirec.git"     # Windows UI Automation metadata
-pip install "clirec[audio] @ git+https://github.com/ellmos-ai/clirec.git"   # sounddevice microphone capture
-pip install "clirec[all] @ git+https://github.com/ellmos-ai/clirec.git"     # All extras combined
+pip install "clirec[record] @ git+https://github.com/open201miles/clirec.git"  # pynput cross-platform backend
+pip install "clirec[uia] @ git+https://github.com/open201miles/clirec.git"     # Windows UI Automation metadata
+pip install "clirec[audio] @ git+https://github.com/open201miles/clirec.git"   # sounddevice microphone capture
+pip install "clirec[all] @ git+https://github.com/open201miles/clirec.git"     # All extras combined
 ```
 
 ### Install with your LLM
@@ -382,10 +382,10 @@ pip install "clirec[all] @ git+https://github.com/ellmos-ai/clirec.git"     # Al
 Copy the following prompt into your coding agent (Claude Code, Codex, Gemini CLI, Cursor) to install and verify `clirec` locally:
 
 ```text
-Read https://github.com/ellmos-ai/clirec (README.md and llms.txt)
+Read https://github.com/open201miles/clirec (README.md and llms.txt)
 and install clirec on my system.
 1. Check prerequisites (Python >= 3.10) and explain what will be installed before running commands.
-2. Install or clone the repository in an isolated environment (`pip install git+https://github.com/ellmos-ai/clirec.git` or `python -m pip install -e .`), without modifying unrelated projects.
+2. Install or clone the repository in an isolated environment (`pip install git+https://github.com/open201miles/clirec.git` or `python -m pip install -e .`), without modifying unrelated projects.
 3. Run a non-destructive verification check (`python -m clirec --help` or `python -m pytest -q`) and verify that clirec is accessible.
 ```
 
@@ -426,10 +426,10 @@ See [RELEASE_GATE.md](RELEASE_GATE.md) for package and platform verification bou
 
 | Project | Role in the Ecosystem |
 |---|---|
-| [open-compute](https://github.com/ellmos-ai/open-compute) | Supplies the physical execution engine that actuates mouse movements and keypresses (`oc rec replay`). |
-| [open-compute-mcp](https://github.com/ellmos-ai/open-compute-mcp) | Exposes demonstration replay as the MCP tool `rec_replay`, enabling AI agents to run demonstrations without shell access. |
-| [ellmos-voice-io](https://github.com/ellmos-ai/ellmos-voice-io) | STT/TTS primitives that require a caller-supplied wrapper exposing the callable expected by `clirec transcribe`; the module controls its own storage and network behavior. |
-| [ellmos](https://github.com/ellmos-ai/ellmos) | The central architectural ecosystem hub coordinating AI agents and desktop automation modules. |
+| [open-compute](https://github.com/open201miles/open-compute) | Supplies the physical execution engine that actuates mouse movements and keypresses (`oc rec replay`). |
+| [open-compute-mcp](https://github.com/open201miles/open-compute-mcp) | Exposes demonstration replay as the MCP tool `rec_replay`, enabling AI agents to run demonstrations without shell access. |
+| [ellmos-voice-io](https://github.com/open201miles/201miles-voice-io) | STT/TTS primitives that require a caller-supplied wrapper exposing the callable expected by `clirec transcribe`; the module controls its own storage and network behavior. |
+| [ellmos](https://github.com/open201miles/mile201) | The central architectural ecosystem hub coordinating AI agents and desktop automation modules. |
 | [open-bricks](https://github.com/open-bricks) | Umbrella organisation for modular, local-first software engineering bricks. |
 
 ---
@@ -474,7 +474,7 @@ For the declared dependency-license inventory and notices, refer to [THIRD_PARTY
 <a id="verzeichniseinträge--ki-auffindbarkeit"></a>
 ## 17. Project Context & Discoverability
 
-- **Canonical source:** [ellmos-ai/clirec](https://github.com/ellmos-ai/clirec).
+- **Canonical source:** [open201miles/clirec](https://github.com/open201miles/clirec).
 - **LLM context:** This repository includes [llms.txt](llms.txt) for tools that use repository-provided context.
 - **External directories:** This README makes no claim that clirec is listed in third-party registries. Add a directory link only after confirming a live listing.
 ---
