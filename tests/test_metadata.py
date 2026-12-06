@@ -499,6 +499,6 @@ def test_llm_installation_quickstart_parity():
     assert "### Install with your LLM" in en_text
     assert "### Mit deinem LLM installieren" in de_text
     assert "## Installation & Quickstart for LLMs" in llms_text
-    assert "pip install git+https://github.com/ellmos-ai/clirec.git" in en_text
-    assert "pip install git+https://github.com/ellmos-ai/clirec.git" in de_text
+    assert "pip install git+https://github.com/open201miles/clirec.git" in en_text
+    assert "pip install git+https://github.com/open201miles/clirec.git" in de_text
     assert "clirec validate" in llms_text

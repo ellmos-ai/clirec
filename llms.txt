@@ -1,6 +1,6 @@
 # clirec
 
-Canonical repository: https://github.com/ellmos-ai/clirec
+Canonical repository: https://github.com/open201miles/clirec
 
 ## Summary
 
@@ -56,13 +56,13 @@ The source tree is version 0.3.0. The 2026-10-02 GitHub API check found no relea
 
 ## Related projects
 
-- open-compute (https://github.com/ellmos-ai/open-compute) - supplies
+- open-compute (https://github.com/open201miles/open-compute) - supplies
   the executor used for replay; exposes oc rec replay.
-- open-compute-mcp (https://github.com/ellmos-ai/open-compute-mcp) - exposes
+- open-compute-mcp (https://github.com/open201miles/open-compute-mcp) - exposes
   replay as the MCP tool rec_replay.
-- ellmos-voice-io (https://github.com/ellmos-ai/ellmos-voice-io) - STT/TTS
+- ellmos-voice-io (https://github.com/open201miles/201miles-voice-io) - STT/TTS
   primitives that can be wrapped as a caller-selected `--module` backend.
-- ellmos (https://github.com/ellmos-ai/ellmos) - ecosystem hub.
+- ellmos (https://github.com/open201miles/mile201) - ecosystem hub.
 
 ## Boundaries
 
@@ -77,7 +77,7 @@ sharing sensitive material.
 ## Installation & Quickstart for LLMs
 
 - Prerequisites: Python >= 3.10
-- Install command: `git clone https://github.com/ellmos-ai/clirec.git && cd clirec && python -m pip install -e .` (or `pip install git+https://github.com/ellmos-ai/clirec.git`)
+- Install command: `git clone https://github.com/open201miles/clirec.git && cd clirec && python -m pip install -e .` (or `pip install git+https://github.com/open201miles/clirec.git`)
 - Verification command: `python -m clirec --help` or `python -c "import clirec; print(clirec.__version__)"`
 - Minimal example: `clirec start demo && clirec stop && clirec validate demo.clirec`
 

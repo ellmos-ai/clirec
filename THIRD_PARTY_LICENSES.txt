@@ -1,4 +1,4 @@
-Third-Party License Information - clirec (ellmos-ai/clirec)
+Third-Party License Information - clirec (open201miles/clirec)
 Project source version: 0.3.0
 Project license: MIT License (see LICENSE)
 Attribution: NOTICE

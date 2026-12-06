@@ -5,10 +5,10 @@
 
 [English](README.md) | [Deutsch](README_de.md)
 
-[![clirec tests](https://github.com/ellmos-ai/clirec/actions/workflows/tests.yml/badge.svg)](https://github.com/ellmos-ai/clirec/actions/workflows/tests.yml)
-[![CodeQL](https://github.com/ellmos-ai/clirec/actions/workflows/codeql.yml/badge.svg)](https://github.com/ellmos-ai/clirec/actions/workflows/codeql.yml)
+[![clirec tests](https://github.com/open201miles/clirec/actions/workflows/tests.yml/badge.svg)](https://github.com/open201miles/clirec/actions/workflows/tests.yml)
+[![CodeQL](https://github.com/open201miles/clirec/actions/workflows/codeql.yml/badge.svg)](https://github.com/open201miles/clirec/actions/workflows/codeql.yml)
 [![Tests: 146 bestanden](https://img.shields.io/badge/tests-146%20bestanden%20%7C%20100%25%20gr%C3%BCn-success)](tests/)
-[![Python Version](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg)](https://github.com/ellmos-ai/clirec)
+[![Python Version](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg)](https://github.com/open201miles/clirec)
 [![Verifiziert: 2026-11-01](https://img.shields.io/badge/verifiziert-2026--11--01-blue.svg)](tests/test_metadata.py)
 [![Level 1 SBOM: Text](https://img.shields.io/badge/Level%201%20SBOM-Text%20Companion-blue)](THIRD_PARTY_LICENSES.txt)
 [![Contributing Guidelines](https://img.shields.io/badge/Contributing-Guidelines-blue)](CONTRIBUTING.md)
@@ -368,13 +368,13 @@ Direkte Installation aus dem Git-Repository:
 
 ```bash
 # Kernpaket (reine Python-Stdlib + ctypes, keine externen Abhängigkeiten)
-pip install git+https://github.com/ellmos-ai/clirec.git
+pip install git+https://github.com/open201miles/clirec.git
 
 # Optionale Extras
-pip install "clirec[record] @ git+https://github.com/ellmos-ai/clirec.git"  # pynput plattformübergreifendes Backend
-pip install "clirec[uia] @ git+https://github.com/ellmos-ai/clirec.git"     # Windows UI Automation Metadaten
-pip install "clirec[audio] @ git+https://github.com/ellmos-ai/clirec.git"   # sounddevice Mikrofonaufnahme
-pip install "clirec[all] @ git+https://github.com/ellmos-ai/clirec.git"     # Alle Extras kombiniert
+pip install "clirec[record] @ git+https://github.com/open201miles/clirec.git"  # pynput plattformübergreifendes Backend
+pip install "clirec[uia] @ git+https://github.com/open201miles/clirec.git"     # Windows UI Automation Metadaten
+pip install "clirec[audio] @ git+https://github.com/open201miles/clirec.git"   # sounddevice Mikrofonaufnahme
+pip install "clirec[all] @ git+https://github.com/open201miles/clirec.git"     # Alle Extras kombiniert
 ```
 
 ### Mit deinem LLM installieren
@@ -382,10 +382,10 @@ pip install "clirec[all] @ git+https://github.com/ellmos-ai/clirec.git"     # Al
 Kopiere diesen Prompt in deinen Coding-Agenten (Claude Code, Codex, Gemini CLI, Cursor), um `clirec` lokal installieren und prüfen zu lassen:
 
 ```text
-Lies https://github.com/ellmos-ai/clirec (README_de.md und llms.txt)
+Lies https://github.com/open201miles/clirec (README_de.md und llms.txt)
 und installiere clirec auf meinem System.
 1. Prüfe zuerst die Voraussetzungen (Python >= 3.10) und erkläre kurz, was installiert wird.
-2. Führe die empfohlene Installation (`pip install git+https://github.com/ellmos-ai/clirec.git` oder `python -m pip install -e .`) in einer isolierten Umgebung (.venv) aus, ohne fremde Projekte zu modifizieren.
+2. Führe die empfohlene Installation (`pip install git+https://github.com/open201miles/clirec.git` oder `python -m pip install -e .`) in einer isolierten Umgebung (.venv) aus, ohne fremde Projekte zu modifizieren.
 3. Führe danach einen kurzen Nicht-destruktiven Test (`python -m clirec --help` oder `python -m pytest -q`) aus und zeige mir, dass clirec einsatzbereit ist.
 ```
 
@@ -426,10 +426,10 @@ Details zu Paketierungs- und Plattform-Verifikationsgrenzen finden sich in [RELE
 
 | Projekt | Rolle im Ökosystem |
 |---|---|
-| [open-compute](https://github.com/ellmos-ai/open-compute) | Stellt die physische Ausführungs-Engine bereit, die Mausbewegungen und Tastatureingaben steuert (`oc rec replay`). |
-| [open-compute-mcp](https://github.com/ellmos-ai/open-compute-mcp) | Exponiert das Replay als MCP-Tool `rec_replay`, sodass KI-Agenten Demonstrationen ohne direkte Shell ausführen können. |
-| [ellmos-voice-io](https://github.com/ellmos-ai/ellmos-voice-io) | STT/TTS-Bausteine, die einen vom Aufrufer bereitgestellten Wrapper benötigen, der die von `clirec transcribe` erwartete Funktion anbietet; das Modul steuert sein eigenes Speicher- und Netzwerkverhalten. |
-| [ellmos](https://github.com/ellmos-ai/ellmos) | Der zentrale Architektur-Hub für KI-Agenten und Desktop-Automatisierungsmodule. |
+| [open-compute](https://github.com/open201miles/open-compute) | Stellt die physische Ausführungs-Engine bereit, die Mausbewegungen und Tastatureingaben steuert (`oc rec replay`). |
+| [open-compute-mcp](https://github.com/open201miles/open-compute-mcp) | Exponiert das Replay als MCP-Tool `rec_replay`, sodass KI-Agenten Demonstrationen ohne direkte Shell ausführen können. |
+| [ellmos-voice-io](https://github.com/open201miles/201miles-voice-io) | STT/TTS-Bausteine, die einen vom Aufrufer bereitgestellten Wrapper benötigen, der die von `clirec transcribe` erwartete Funktion anbietet; das Modul steuert sein eigenes Speicher- und Netzwerkverhalten. |
+| [ellmos](https://github.com/open201miles/mile201) | Der zentrale Architektur-Hub für KI-Agenten und Desktop-Automatisierungsmodule. |
 | [open-bricks](https://github.com/open-bricks) | Dachorganisation für modulare, lokale Open-Source-Softwarebausteine. |
 
 ---
@@ -474,7 +474,7 @@ Die Lizenzinventare der deklarierten Abhängigkeiten und die Hinweise dazu stehe
 <a id="verzeichniseinträge--ki-auffindbarkeit"></a>
 ## 17. Projektkontext & Auffindbarkeit
 
-- **Kanonische Quelle:** [ellmos-ai/clirec](https://github.com/ellmos-ai/clirec).
+- **Kanonische Quelle:** [open201miles/clirec](https://github.com/open201miles/clirec).
 - **LLM-Kontext:** Dieses Repository enthält [llms.txt](llms.txt) für Werkzeuge, die Repository-Kontext verwenden.
 - **Externe Verzeichnisse:** Diese README behauptet keine Einträge in Verzeichnissen Dritter. Ein Link wird erst nach Prüfung eines aktuellen Eintrags ergänzt.
 ---

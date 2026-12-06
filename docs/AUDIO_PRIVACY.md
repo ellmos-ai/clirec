@@ -61,6 +61,6 @@ control; review that module's behavior before using it. clirec implements no
 Whisper, Vosk, or cloud STT engine.
 
 For a local-first STT/TTS building block in the same ecosystem, see
-https://github.com/ellmos-ai/ellmos-voice-io. It exposes transcribe_file as a
+https://github.com/open201miles/201miles-voice-io. It exposes transcribe_file as a
 method on SpeechToText rather than at module level and takes no persist
 argument, so a thin wrapper module is needed to satisfy the contract above.

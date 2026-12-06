@@ -4,8 +4,8 @@
 
 - Quellversion: `0.3.0`; im GitHub-API-Abruf vom 2026-10-02 wurde kein Release und kein Tag gefunden.
 - Historische Nachweise: Tests und Lint wurden am 2026-08-20 unter Windows 11 / Python 3.12 ausgeführt; Suite und Lint wurden am 2026-09-03 erneut gezählt. Diese Daten bezeichnen historische Läufe.
-- Repository: `https://github.com/ellmos-ai/clirec`
-- Distributionsstand (API-Abruf 2026-10-02): Die GitHub-[Releases-API](https://api.github.com/repos/ellmos-ai/clirec/releases) und die [Tag-Refs-API](https://api.github.com/repos/ellmos-ai/clirec/git/matching-refs/tags/) lieferten leere Ergebnisse. Der aktuelle Status auf PyPI konnte in dieser Prüfung nicht bestätigt werden, weil der direkte Zugriff auf den [PyPI-JSON-Endpunkt](https://pypi.org/pypi/clirec/json) nicht verfügbar war. Ein dort am 2026-09-03 dokumentierter HTTP-404 ist nur ein historischer Befund und belegt weder den heutigen Veröffentlichungs- noch Reservierungsstatus. Die README beschreibt die Installation aus dem Git-Repository.
+- Repository: `https://github.com/open201miles/clirec`
+- Distributionsstand (API-Abruf 2026-10-02): Die GitHub-[Releases-API](https://api.github.com/repos/open201miles/clirec/releases) und die [Tag-Refs-API](https://api.github.com/repos/open201miles/clirec/git/matching-refs/tags/) lieferten leere Ergebnisse. Der aktuelle Status auf PyPI konnte in dieser Prüfung nicht bestätigt werden, weil der direkte Zugriff auf den [PyPI-JSON-Endpunkt](https://pypi.org/pypi/clirec/json) nicht verfügbar war. Ein dort am 2026-09-03 dokumentierter HTTP-404 ist nur ein historischer Befund und belegt weder den heutigen Veröffentlichungs- noch Reservierungsstatus. Die README beschreibt die Installation aus dem Git-Repository.
 
 ## Historisch verifizierte Gates
 
